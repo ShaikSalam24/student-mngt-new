@@ -1,0 +1,25 @@
+Django>=5.2,<5.3
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+#psycopg[binary] PostgreSQL
+mysqlclient
+python-decouple
+drf-spectacular
+
+#python -m venv .venv
+#python -m pip install -r requirements.txt
+#python -m pip install -r requirements.txt
+#django-admin startproject config .
+#python manage.py startapp accounts
+#python manage.py check
+#python -m pip install --upgrade pip
+#pip install -r requirements.txt
+#python -m django --version
+#python manage.py migrate
+#python manage.py makemigrations accounts
+#python manage.py migrate
+#python manage.py showmigrations accounts
+#python manage.py makemigrations accounts
+#python manage.py createsuperuser
+#python manage.py runserver
